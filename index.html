@@ -383,6 +383,7 @@ footer{border-top:1px solid var(--v-linea);padding:40px 0 48px}
           <a href="ivcba.html" role="menuitem">IV-CBA · Índice de vulnerabilidad</a>
           <a href="explorador-precios.html" role="menuitem">Explorador de precios</a>
           <a href="alzas-precios.html" role="menuitem">Alzas de precios</a>
+          <a href="cenas-fin-de-ano.html" role="menuitem">Cenas de fin de año</a>
           <a href="evolucion-cba-2026.html#simulador" role="menuitem">Canasta básica por familia</a>
         </div>
       </div>
@@ -402,6 +403,44 @@ footer{border-top:1px solid var(--v-linea);padding:40px 0 48px}
     </div>
   </div>
 </header>
+
+<!-- ===== ESPECIAL FIESTAS 2026 (temporal: quitar en enero) ===== -->
+<section class="fiestas" id="fiestas" aria-label="Especial fiestas de fin de año">
+  <style>
+  .fiestas{background:linear-gradient(180deg,#0f2e21 0%,var(--verde) 100%);border-bottom:1px solid var(--v-linea);padding:clamp(40px,6vw,64px) 0}
+  .fiestas .fz-in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,4vw,48px);align-items:center}
+  .fiestas .eyebrow{color:var(--ocre)}
+  .fiestas h2{font-family:"Fraunces",Georgia,serif;font-weight:600;color:#FBF8F0;font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:14px}
+  .fiestas .lede{color:#B7C9BC;margin-bottom:22px}
+  .fiestas .fz-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .fiestas .fz-card{display:block;text-decoration:none;background:var(--v-800);border:1px solid var(--v-linea);border-radius:10px;padding:16px 18px;transition:border-color .2s,transform .2s}
+  .fiestas .fz-card:hover{border-color:var(--ocre);transform:translateY(-3px)}
+  .fiestas .fz-k{font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--lima)}
+  .fiestas .fz-n{font-size:clamp(1.5rem,2.6vw,1.9rem);font-weight:800;color:#FBF8F0;letter-spacing:-.02em;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+  .fiestas .fz-d{font-size:.8rem;color:#9FB4A6}.fiestas .fz-d b{color:var(--ocre)}
+  .fiestas .fz-note{font-size:.72rem;color:#7F9587;margin-top:12px}
+  @media(max-width:900px){.fiestas .fz-in{grid-template-columns:1fr}}
+  @media(max-width:460px){.fiestas .fz-grid{grid-template-columns:1fr}}
+  </style>
+  <div class="wrap fz-in">
+    <div>
+      <div class="eyebrow">Especial fiestas 2026</div>
+      <h2>¿Cuánto cuesta la cena de Navidad y Año Nuevo?</h2>
+      <p class="lede">Ocho cenas típicas para las fiestas, con precios de supermercado de ODEPA: cuánto cuestan hoy, cuánto subieron desde 2015 y qué ingrediente pesa más. Ajusta el número de personas y suma las cábalas de Año Nuevo.</p>
+      <a class="btn btn-solid" href="cenas-fin-de-ano.html">Calcula tu cena →</a>
+    </div>
+    <div>
+      <div class="fz-grid">
+        <a class="fz-card" href="cenas-fin-de-ano.html"><div class="fz-k">Pavo con papas duquesas</div><div class="fz-n">$33.780</div><div class="fz-d">6 personas · <b>+96%</b> desde 2015</div></a>
+        <a class="fz-card" href="cenas-fin-de-ano.html"><div class="fz-k">Asado de lomo vetado</div><div class="fz-n">$47.384</div><div class="fz-d">6 personas · <b>+99%</b> desde 2015</div></a>
+        <a class="fz-card" href="cenas-fin-de-ano.html"><div class="fz-k">Parrillada mixta</div><div class="fz-n">$43.718</div><div class="fz-d">6 personas · <b>+91%</b> desde 2015</div></a>
+        <a class="fz-card" href="cenas-fin-de-ano.html"><div class="fz-k">Pollo asado</div><div class="fz-n">$20.231</div><div class="fz-d">6 personas · <b>+91%</b> desde 2015</div></a>
+      </div>
+      <p class="fz-note">Precios promedio de supermercado de las últimas cuatro semanas (al 27 de noviembre de 2026). El IPC subió 63% en el mismo periodo.</p>
+    </div>
+  </div>
+</section>
+<!-- ===== /ESPECIAL FIESTAS 2026 ===== -->
 
 <section class="hero-cards-band" aria-label="Indicadores destacados">
   <div class="wrap">
