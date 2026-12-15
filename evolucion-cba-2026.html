@@ -376,9 +376,10 @@ const CBA_DATA = [
   { mes:"Ago", mesLargo:"agosto",  cba:92327, varMensual: 1.2, var12m:5.0 },
   { mes:"Sep", mesLargo:"septiembre", cba:92833, varMensual: 0.5, var12m:4.7 },
   { mes:"Oct", mesLargo:"octubre",  cba:93678, varMensual: 0.9, var12m:5.2 },
+  { mes:"Nov", mesLargo:"noviembre", cba:94006, varMensual: 0.3, var12m:5.2 },
 ];
 const ACUM_ANUAL = "5,2%";        /* variación últimos 12 meses (columna final), Cuadro 3 del informe */
-const IPC_12M = "4,5%";           /* IPC general a 12 meses, mismo mes */
+const IPC_12M = "4,8%";           /* IPC general a 12 meses, mismo mes */
 const INGRESO_REF = 468954;       /* sueldo mínimo líquido (bruto $553.553, mayo 2026) */
 
 const C = { verde:"#123728", verdeMed:"#3E6E35", lima:"#8AA951", ocre:"#D18B25",
@@ -394,7 +395,7 @@ const primero = CBA_DATA[0];
 /* ---------- franja de cifras ---------- */
 document.getElementById("kpis").innerHTML = [
   { fig:fCLP(ultimo.cba), lbl:`cuesta la canasta básica por persona en ${ultimo.mesLargo} de 2026.`, src:`Mindesaf · ${ultimo.mesLargo} 2026` },
-  { fig:fPct(ultimo.var12m), lbl:`subió en doce meses, desde ${fPct(previo.var12m)} el mes anterior.`, src:"Variación interanual" },
+  { fig:fPct(ultimo.var12m), lbl: ultimo.var12m===previo.var12m ? "subió en doce meses, igual que el mes anterior." : `subió en doce meses, desde ${fPct(previo.var12m)} el mes anterior.`, src:"Variación interanual" },
   { fig:IPC_12M, lbl:`subió el IPC general en el mismo período.`, src:"IPC · 12 meses" },
   { fig:fCLP(Math.round(ultimo.cba*3)), lbl:"cuesta alimentar un hogar de cuatro personas (3,0 adultos-equivalentes) durante un mes.", src:"CBA × 3,0 adultos-eq." },
 ].map(k=>`<div class="stat"><div class="fig">${k.fig}</div><div class="lbl">${k.lbl}</div><div class="src">${k.src}</div></div>`).join("");
@@ -402,7 +403,7 @@ document.getElementById("kpis").innerHTML = [
 document.getElementById("notaNivel").innerHTML =
   `Entre ${primero.mesLargo} y ${ultimo.mesLargo} de 2026 la canasta pasó de <strong>${fCLP(primero.cba)}</strong> a ` +
   `<strong>${fCLP(ultimo.cba)}</strong> por persona, con una variación de <strong>${ACUM_ANUAL}</strong> en los últimos doce meses. ` +
-  `En todo el período corre por sobre el IPC general: la comida le gana al promedio, y eso golpea primero a los hogares que ya destinan la mayor parte de su presupuesto a alimentarse.`;
+  `En todos los meses del año, salvo mayo, su alza a doce meses superó la del IPC general: la comida le gana al promedio, y eso golpea primero a los hogares que ya destinan la mayor parte de su presupuesto a alimentarse.`;
 
 /* ---------- gráficos ---------- */
 window.addEventListener("DOMContentLoaded", init);
