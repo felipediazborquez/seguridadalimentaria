@@ -385,6 +385,7 @@ footer{border-top:1px solid var(--v-linea);padding:40px 0 48px}
           <a href="alzas-precios.html" role="menuitem">Alzas de precios</a>
           <a href="cenas-fin-de-ano.html" role="menuitem">Cenas de fin de año</a>
           <a href="evolucion-cba-2026.html#simulador" role="menuitem">Canasta básica por familia</a>
+          <a href="mapa-iva-alimentos.html" role="menuitem">Mapa mundial · IVA a los alimentos</a>
         </div>
       </div>
       <a href="#publicaciones">Publicaciones</a>
@@ -441,6 +442,49 @@ footer{border-top:1px solid var(--v-linea);padding:40px 0 48px}
   </div>
 </section>
 <!-- ===== /ESPECIAL FIESTAS 2026 ===== -->
+
+<!-- ===== NUEVO: MAPA MUNDIAL IVA A LOS ALIMENTOS ===== -->
+<section class="ivapromo" id="mapa-iva" aria-label="Nueva herramienta: mapa mundial del IVA a los alimentos">
+  <style>
+  .ivapromo{background:var(--v-800);border-bottom:1px solid var(--v-linea);padding:clamp(40px,6vw,64px) 0;position:relative;overflow:hidden}
+  .ivapromo::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 90% at 92% 10%,rgba(209,139,37,.14),transparent 60%);pointer-events:none}
+  .ivapromo .ip-in{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,48px);align-items:center}
+  .ivapromo .ip-badge{display:inline-flex;align-items:center;gap:8px;font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#22160A;background:var(--ocre);border-radius:999px;padding:5px 12px;margin-bottom:16px}
+  .ivapromo h2{font-family:"Fraunces",Georgia,serif;font-weight:600;color:#FBF8F0;font-size:clamp(1.7rem,3.6vw,2.6rem);margin-bottom:14px}
+  .ivapromo h2 em{font-style:normal;color:var(--ocre)}
+  .ivapromo .lede{color:#B7C9BC;margin-bottom:22px}
+  .ivapromo .ip-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .ivapromo .ip-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .ivapromo .ip-card{display:block;text-decoration:none;background:var(--verde);border:1px solid var(--v-linea);border-radius:10px;padding:16px 18px;transition:border-color .2s,transform .2s}
+  .ivapromo .ip-card:hover{border-color:var(--ocre);transform:translateY(-3px)}
+  .ivapromo .ip-k{font-size:.66rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--lima)}
+  .ivapromo .ip-n{font-size:clamp(1.5rem,2.6vw,1.9rem);font-weight:800;color:#FBF8F0;letter-spacing:-.02em;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+  .ivapromo .ip-n.oc{color:var(--ocre)}
+  .ivapromo .ip-n.sm{font-size:clamp(1.15rem,1.9vw,1.4rem);line-height:1.2;margin:8px 0 6px}
+  .ivapromo .ip-d{font-size:.8rem;color:#9FB4A6;line-height:1.45}
+  .ivapromo .ip-note{font-size:.72rem;color:#7F9587;margin-top:12px}
+  @media(max-width:900px){.ivapromo .ip-in{grid-template-columns:1fr}}
+  @media(max-width:460px){.ivapromo .ip-grid{grid-template-columns:1fr}}
+  </style>
+  <div class="wrap ip-in">
+    <div>
+      <span class="ip-badge">Nueva herramienta</span>
+      <h2>El IVA a los alimentos <em>en el mundo</em></h2>
+      <p class="lede">Comparamos cómo 96 países gravan la comida: quién exime los alimentos básicos, quién les aplica una tasa reducida y quién devuelve el impuesto a los hogares. Chile cobra el 19&nbsp;% completo, sin alivio ni devolución. Explora el mapa país por país, con su fuente y la fecha de revisión.</p>
+      <div class="ip-cta"><a class="btn btn-solid" href="mapa-iva-alimentos.html">Explorar el mapa →</a></div>
+    </div>
+    <div>
+      <div class="ip-grid">
+        <a class="ip-card" href="mapa-iva-alimentos.html"><div class="ip-k">Sin excepción para alimentos</div><div class="ip-n">13 de 96</div><div class="ip-d">países cobran la tasa general completa a los alimentos básicos</div></a>
+        <a class="ip-card" href="mapa-iva-alimentos.html"><div class="ip-k">Chile</div><div class="ip-n oc">19&nbsp;%</div><div class="ip-d">la tasa más alta sobre alimentos básicos en América Latina y el Caribe</div></a>
+        <a class="ip-card" href="mapa-iva-alimentos.html"><div class="ip-k">Japón</div><div class="ip-n">8&nbsp;% → 1&nbsp;%</div><div class="ip-d">ley aprobada el 14 de diciembre; rige desde abril de 2027</div></a>
+        <a class="ip-card" href="mapa-iva-alimentos.html"><div class="ip-k">Alivio y devolución</div><div class="ip-n sm">Canadá y Colombia</div><div class="ip-d">eximen la canasta básica y además devuelven impuesto a los hogares de menores ingresos</div></a>
+      </div>
+      <p class="ip-note">Revisión de diciembre de 2026. Fuentes oficiales y especializadas por país, detalladas en el mapa.</p>
+    </div>
+  </div>
+</section>
+<!-- ===== /NUEVO: MAPA IVA ===== -->
 
 <section class="hero-cards-band" aria-label="Indicadores destacados">
   <div class="wrap">
